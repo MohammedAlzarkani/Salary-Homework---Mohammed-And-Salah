@@ -1,0 +1,93 @@
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.exe
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.deps.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.runtimeconfig.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form1.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.GenerateResource.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfoInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfo.cs
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.CoreCompileInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\refint\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.genruntimeconfig.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\ref\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form2.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AddUser.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.exe
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.deps.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.runtimeconfig.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AddUser.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form1.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form2.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.GenerateResource.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfoInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfo.cs
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.CoreCompileInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\refint\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.genruntimeconfig.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - Copy\SalaryHw\obj\Debug\net9.0-windows\ref\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.exe
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.deps.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.runtimeconfig.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AddUser.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form1.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form2.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.GenerateResource.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfoInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfo.cs
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.CoreCompileInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\refint\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.genruntimeconfig.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\ref\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Properties.Resources.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AddUser.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form1.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form2.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Properties.Resources.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.GenerateResource.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfoInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfo.cs
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.CoreCompileInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\refint\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.exe
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.deps.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.runtimeconfig.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.genruntimeconfig.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - Copy\SalaryHw\obj\Debug\net9.0-windows\ref\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.exe
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.deps.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.runtimeconfig.json
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\bin\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AddUser.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form1.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Form2.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.Properties.Resources.resources
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.GenerateResource.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfoInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.AssemblyInfo.cs
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.csproj.CoreCompileInputs.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\refint\SalaryHw.dll
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.pdb
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\SalaryHw.genruntimeconfig.cache
+C:\Users\MohammedJawad\Desktop\OCR Form Project\SalaryHw - New Update - New\SalaryHw\obj\Debug\net9.0-windows\ref\SalaryHw.dll
